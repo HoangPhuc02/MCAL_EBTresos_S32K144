@@ -1,0 +1,35 @@
+# Build outputs
+Build/obj/*.o
+Build/obj/*.d
+Build/obj/*.su
+Build/*.elf
+Build/*.hex
+Build/*.bin
+Build/*.map
+
+# IDE specific
+.settings/
+.metadata/
+.cproject
+.project
+*.launch
+
+# Debug files
+Debug/
+Release/
+
+# Temporary files
+*.bak
+*.tmp
+*~
+.DS_Store
+
+# EB Tresos generated files
+config/output/
+config/.metadata/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
